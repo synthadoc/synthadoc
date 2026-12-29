@@ -1,0 +1,1 @@
+Install synthadoc - Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixes contradictions. A RAG alternative with MCP, Obsidian and team sign-in.
